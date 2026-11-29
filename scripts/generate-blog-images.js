@@ -111,6 +111,8 @@ function context(lang) {
     // Text with Arabic-script words is laid out right to left, where text-anchor "start" is the
     // right edge
     const rtlText = rtl && !o.ltr && /[\u0590-\u08FF\uFB50-\uFEFF]/.test(s);
+    // Dollar amounts inside right-to-left text keep their order ("$39", not "39$")
+    if (rtlText) s = s.replace(/[\u200E]?([\u2212+]?\$[\d,]+(?:\.\d+)?)[\u200E]?/g, '\u2066$1\u2069');
     const a = rtlText ? flip[edge] : edge;
     const room = o.max || (anchor === 'middle' ? W - 112 : anchor === 'end' ? x - 56 : (o.frameW || W) - 56 - x);
     const min = size * 0.62;
@@ -517,7 +519,7 @@ async function discountImages({ rtl, S, t, legend, frame }) {
   const basket = Discount.calculateDiscount(120, 25, { stackedDiscountPercent: 10, taxPercent: 8 });
 
   // 1. Waterfall from the tag price to the receipt
-  const base = 560, top = 190, vmax = 130, sy = v => base - v / vmax * (base - top);
+  const base = 530, top = 180, vmax = 130, sy = v => base - v / vmax * (base - top);
   const colW = 150, step = 205, x0 = 110;
   const X = (i) => (rtl ? W - (x0 + i * step) - colW : x0 + i * step);
   const cols = [
@@ -547,7 +549,7 @@ async function discountImages({ rtl, S, t, legend, frame }) {
   }
   out['checkout-from-tag-to-receipt'] = await frame(S(k + 'checkout.title'), S(k + 'checkout.subtitle', { saved: usd(basket.totalSavings), pct: `${basket.totalSavingsPercent}%` }), `
   ${g1}
-  ${await t(56, 640, S(k + 'checkout.note'), { size: 20, fill: C.muted, max: W - 112 - 190 })}`);
+  ${await t(56, 614, S(k + 'checkout.note'), { size: 20, fill: C.muted, max: W - 112 - 190 })}`);
 
   // 2. The order of a percentage and a fixed coupon
   const pctFirst = 120 * 0.75 - 20, couponFirst = (120 - 20) * 0.75;
