@@ -29,7 +29,7 @@ faqs:
     answer: "Ein Rabatt des Geschäfts senkt in der Regel den Preis, auf den die Steuer anfällt. Bei 8% Steuer kostet der Warenkorb von $81 also $81 × 1.08 = $87.48. In einigen US-Bundesstaaten, darunter New York und New Jersey, senkt ein Herstellergutschein den besteuerten Preis nicht. Prüfe deshalb die Regeln dort, wo du einkaufst."
 ---
 
-Um einen Rabatt zu berechnen, multiplizierst du den Preis mit dem Rabatt als Dezimalzahl und ziehst das Ergebnis ab. Oder du multiplizierst den Preis in einem Schritt mit (1 − Rabatt). Eine Jacke für $120 mit 25% Rabatt kostet $120 × 0.75 = $90. Weitere Gutscheine werden vom reduzierten Preis abgezogen, und die Steuer kommt ganz am Ende dazu, wie der Einkauf unten zeigt.
+Um einen Rabatt zu berechnen, multiplizierst du den Preis mit dem Rabatt als Dezimalzahl und ziehst das Ergebnis vom Preis ab. Oder du machst es in einem Schritt und multiplizierst den Preis mit (1 − Rabatt). Eine Jacke für $120 mit 25% Rabatt kostet $120 × 0.75 = $90. Jeder weitere Gutschein geht von diesen $90 ab, nicht von den $120, und die Steuer kommt ganz zum Schluss.
 
 <div class="key-takeaways">
 <p class="key-takeaways-title">Das Wichtigste in Kürze</p>
@@ -42,13 +42,13 @@ Um einen Rabatt zu berechnen, multiplizierst du den Preis mit dem Rabatt als Dez
 </ul>
 </div>
 
-Der Preis auf dem Etikett ist selten der Preis, den du zahlst. Da ist der Rabatt im Sale, ein Code an der Kasse, manchmal ein Gutschein über einen festen Betrag und dann noch die Steuer. Jeder Schritt ist einfach, aber die Reihenfolge zählt, und die Abkürzungen, die man im Kopf nimmt, liegen oft ein paar Dollar daneben. Hier wird ein Einkauf vom Etikett bis zum Kassenbon durchgerechnet.
+Der Preis auf dem Etikett ist fast nie der, den du am Ende zahlst. Erst kommt der Rabatt im Sale, dann ein Code, den du an der Kasse gefunden hast, vielleicht noch ein Gutschein über einen festen Betrag, und obendrauf die Steuer. Nichts davon ist schwere Mathematik. Knifflig ist die Reihenfolge, und die Abkürzungen, die wir alle im Kopf nehmen („25 plus 10, also 35% Rabatt“), liegen meist ein paar Dollar daneben. Rechnen wir deshalb einen Warenkorb vom Etikett bis zum Kassenbon durch.
 
 ## Wie berechnet man einen Rabatt?
 
-Multipliziere den Preis mit dem Rabatt als Dezimalzahl, um die Ersparnis zu erhalten, und ziehe sie dann vom Preis ab. Eine Jacke für $120 mit 25% Rabatt: $120 × 0.25 = $30 Ersparnis, sie kostet also $90. Schneller geht es mit einer einzigen Multiplikation: 25% Rabatt heißt, du zahlst 75%, und $120 × 0.75 = $90.
+Rechne zuerst die Ersparnis aus: Preis mal Rabatt als Dezimalzahl. Eine Jacke für $120 mit 25% Rabatt: $120 × 0.25 = $30 Ersparnis, du zahlst also $90. Noch schneller geht es andersherum. Bei 25% Rabatt zahlst du 75%, und $120 × 0.75 = $90. Eine Rechnung statt zwei.
 
-Diese Tabelle zeigt die üblichen Rabatte auf denselben Preis von $120.
+Hier derselbe Preis von $120 mit den Rabatten, die man am häufigsten sieht.
 
 | Rabatt | Ersparnis | Du zahlst | Kontrolle in einem Schritt |
 |---|---|---|---|
@@ -61,55 +61,55 @@ Diese Tabelle zeigt die üblichen Rabatte auf denselben Preis von $120.
 | 50% | $60 | $60 | $120 × 0.50 |
 | 70% | $84 | $36 | $120 × 0.30 |
 
-Im Kopf fängst du am besten bei 10% an: Verschiebe das Dezimalzeichen um eine Stelle nach links, 10% von $120 sind also $12. 20% sind dann das Doppelte, $24, und 5% die Hälfte davon, $6. Ein Rabatt von 25% ist ein Viertel des Preises, 50% sind die Hälfte.
+Im Kopf fängst du am besten bei 10% an. Verschiebe das Dezimalzeichen um eine Stelle nach links, und 10% von $120 sind $12. Verdoppelt hast du 20% ($24), halbiert 5% ($6). 25% Rabatt sind einfach ein Viertel des Preises, 50% die Hälfte. Damit prüfst du die meisten Etiketten im Laden, ohne das Handy herauszuholen.
 
-Der [Rabattrechner](/tools/discount-calculator/) rechnet dasselbe für jeden Preis. Gib den Preis und den Prozentsatz ein, und er zeigt dir die Ersparnis und den Preis, den du zahlst.
+Wenn du nicht selbst rechnen willst: Der [Rabattrechner](/tools/discount-calculator/) nimmt jeden Preis und jeden Prozentsatz und zeigt dir die Ersparnis und den Preis, den du zahlst.
 
 ## Wie kombiniert man zwei Rabatte?
 
-Ziehe den zweiten Rabatt vom Preis nach dem ersten ab, nicht vom ursprünglichen Preis. Unsere Jacke ist um 25% reduziert und kostet $90. Ein Code über 10% an der Kasse zieht $9 von den $90 ab, nicht $12 von den $120. Der Preis liegt bei $81: insgesamt $39 oder 32.5% Ersparnis, nicht 35%.
+Der zweite Rabatt geht von dem Preis ab, der nach dem ersten übrig bleibt. Unsere Jacke ist um 25% reduziert und kostet also $90. Ein Code über 10% an der Kasse zieht dann $9 von diesen $90 ab. Nicht $12 von den $120. Am Ende kostet die Jacke $81, das sind insgesamt $39 weniger: 32.5%, nicht die 35%, nach denen es sich anfühlt.
 
 <figure class="post-figure">
 <img src="/assets/blog/how-to-calculate-a-discount/de/checkout-from-tag-to-receipt.webp" width="1600" height="900" alt="Wasserfalldiagramm eines Einkaufs: eine Jacke für $120, minus $30 für 25% Rabatt, ergibt $90; minus $9 für einen 10%-Code ergibt $81; plus $6.48 für 8% Umsatzsteuer ergibt $87.48 zu zahlen. Insgesamt gespart: $39, also 32.5%." loading="lazy" decoding="async">
 <figcaption>Jeder Schritt rechnet mit dem Preis, den der vorige übrig lässt. Der 10%-Code spart $9, nicht $12.</figcaption>
 </figure>
 
-Als Formel ist der kombinierte Rabatt 1 − (1 − erster) × (1 − zweiter). Hier sind das 1 − 0.75 × 0.90 = 1 − 0.675 = 0.325, also 32.5%. Bei zwei Prozentrabatten spielt die Reihenfolge keine Rolle: Erst 10% und dann 25% Rabatt ergibt ebenfalls $81.
+Wer Formeln mag: Der kombinierte Rabatt ist 1 − (1 − erster) × (1 − zweiter). Hier also 1 − 0.75 × 0.90 = 1 − 0.675 = 0.325, das sind 32.5%. Bei zwei Prozentrabatten ist die Reihenfolge egal. Zieh erst 10% und dann 25% ab, und du landest trotzdem bei $81.
 
 ## Spielt die Reihenfolge bei einem Gutschein über einen festen Betrag eine Rolle?
 
-Ja. Ist ein Gutschein ein fester Betrag, etwa $20 Rabatt, ändert die Reihenfolge den Preis. Erst 25% Rabatt und dann $20: Die Jacke kostet $120 × 0.75 − $20 = $70. Erst die $20 und dann 25%: Sie kostet ($120 − $20) × 0.75 = $75. Welche Reihenfolge gilt, legen die Bedingungen des Shops fest.
+Ja, und genau hier vertun sich viele. Sobald einer der Rabatte ein fester Betrag ist, etwa $20, ändert die Reihenfolge, was du zahlst. Erst 25% Rabatt und dann die $20: Die Jacke kostet $120 × 0.75 − $20 = $70. Erst die $20 und dann 25%: Sie kostet ($120 − $20) × 0.75 = $75. Welche Reihenfolge du bekommst, legen die Bedingungen des Shops fest.
 
 <figure class="post-figure">
 <img src="/assets/blog/how-to-calculate-a-discount/de/coupon-order-matters.webp" width="1600" height="900" alt="Zwei Wege für eine Jacke für $120 mit 25% Rabatt und einem Gutschein über $20. Prozente zuerst: Aus $120 werden $90, dann $70. Gutschein zuerst: Aus $120 werden $100, dann $75. Dieselben zwei Rabatte, $5 Unterschied." loading="lazy" decoding="async">
 <figcaption>Dieselben zwei Rabatte, $5 Unterschied. Der Prozentrabatt spart mehr, wenn er vom höheren Preis abgezogen wird.</figcaption>
 </figure>
 
-Der Grund ist einfach. Ein Prozentrabatt spart mehr, wenn er von einem höheren Preis abgezogen wird. Du willst ihn also zuerst und den festen Gutschein zuletzt. Die meisten Onlineshops wenden Gutscheine in ihrer eigenen, festen Reihenfolge an, du kannst also nicht immer wählen. Wenn doch, oder wenn du zwei Shops vergleichst, macht das hier $5 aus.
+Warum? Ein Prozentrabatt ist mehr wert, wenn er von einem höheren Preis abgeht. Im Idealfall kommt also zuerst der Prozentrabatt und ganz zuletzt der feste Gutschein. In der Praxis wenden die meisten Onlineshops Gutscheine in ihrer eigenen, festen Reihenfolge an, und mitreden kannst du da nicht. Gut zu wissen ist es trotzdem, wenn du zwei Shops vergleichst oder die Summe plötzlich $5 höher ausfällt als erwartet.
 
 ## Wird die Umsatzsteuer vor oder nach dem Rabatt berechnet?
 
-Ein Rabatt des Geschäfts senkt in der Regel den Preis, auf den die Steuer anfällt, die Steuer kommt also zuletzt. Bei 8% Umsatzsteuer auf unseren Warenkorb von $81 beträgt die Steuer $81 × 0.08 = $6.48, und du zahlst $87.48. Würde stattdessen der ursprüngliche Preis von $120 besteuert, kämen $9.60 dazu, also $3.12 zu viel.
+Meistens danach. Ein Rabatt des Geschäfts senkt den Preis, auf den die Steuer anfällt, die Steuer ist also der letzte Schritt. Bei 8% Umsatzsteuer auf unseren Warenkorb von $81 sind das $81 × 0.08 = $6.48 Steuer, und du zahlst $87.48. Würde der Shop stattdessen den ursprünglichen Preis von $120 besteuern, lägen die Steuern bei $9.60, also $3.12 mehr als nötig.
 
-Gutscheine vom Hersteller können anders behandelt werden. In einigen US-Bundesstaaten, darunter [New York](https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/coupons_and_food_stamps.htm) und New Jersey, senkt ein Herstellergutschein den besteuerten Preis nicht, weil das Geschäft den Betrag erstattet bekommt. Die Steuer wird dann auf den Preis vor diesem Gutschein berechnet. Die Regeln unterscheiden sich von Bundesstaat zu Bundesstaat. Wirkt die Steuer auf deinem Kassenbon zu hoch, solltest du das zuerst prüfen.
+Bei Herstellergutscheinen kann das anders laufen. In einigen US-Bundesstaaten, darunter [New York](https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/coupons_and_food_stamps.htm) und New Jersey, senkt ein Herstellergutschein den besteuerten Preis nicht, weil der Shop das Geld vom Hersteller zurückbekommt. Du zahlst die Steuer dann auf den Preis vor diesem Gutschein. Jeder Bundesstaat hat eigene Regeln, und wenn dir die Steuer auf einem Kassenbon zu hoch vorkommt, würde ich genau das als Erstes prüfen.
 
-In Deutschland und der übrigen EU, in Großbritannien und in vielen anderen Ländern ist die Mehrwertsteuer im Preis am Regal schon enthalten. Der Rabatt wird dort einfach vom angezeigten Preis abgezogen.
+In Deutschland und der übrigen EU, in Großbritannien und in vielen anderen Ländern ist die Mehrwertsteuer im Preis am Regal schon enthalten, all das spielt dort also keine Rolle. Der Rabatt geht einfach vom angezeigten Preis ab.
 
 ## Wie berechnet man den Rabatt in Prozent aus zwei Preisen?
 
-Ziehe den reduzierten Preis vom ursprünglichen Preis ab, teile durch den ursprünglichen Preis und multipliziere mit 100. Sinkt ein Preis von $80 auf $56, sind das (80 − 56) ÷ 80 × 100 = 30% Rabatt. Teile immer durch den ursprünglichen Preis, denn der Rabatt ist ein Anteil dessen, was der Artikel vor dem Sale gekostet hat.
+Ziehe den reduzierten Preis vom ursprünglichen ab, teile durch den ursprünglichen Preis und multipliziere mit 100. Sinkt ein Preis von $80 auf $56, sind das (80 − 56) ÷ 80 × 100 = 30% Rabatt. Teile immer durch den ursprünglichen Preis. Der Rabatt ist ein Anteil dessen, was der Artikel vor dem Sale gekostet hat, nicht danach.
 
-Teilst du stattdessen durch den reduzierten Preis, kommst du auf 24 ÷ 56 = 42.9%, und das Angebot wirkt viel besser, als es ist. Dieselbe Regel steckt hinter jeder prozentualen Veränderung, erklärt im Ratgeber zu [Prozentformeln](/blog/percentage-formulas-explained/). Für Preissteigerungen und -senkungen allgemein nimm den [Rechner für prozentuale Veränderung](/tools/percentage-change-calculator/).
+Teilst du aus Versehen durch den reduzierten Preis, kommst du auf 24 ÷ 56 = 42.9%, und das Angebot sieht deutlich besser aus, als es ist. Dieselbe Regel steckt hinter jeder prozentualen Veränderung, und der Ratgeber zu [Prozentformeln](/blog/percentage-formulas-explained/) geht ausführlicher darauf ein. Für Preise, die allgemein steigen oder fallen, gibt es den [Rechner für prozentuale Veränderung](/tools/percentage-change-calculator/).
 
 ## Wie berechnet man den ursprünglichen Preis aus dem reduzierten Preis?
 
-Teile den reduzierten Preis durch (1 − Rabatt). Kostet ein Mantel nach 30% Rabatt $63, lag der ursprüngliche Preis bei $63 ÷ 0.70 = $90. Multipliziere $63 nicht mit 1.30: Das ergibt $81.90, denn die 30% wurden von $90 abgezogen, nicht von $63.
+Teile den reduzierten Preis durch (1 − Rabatt). Kostet ein Mantel nach 30% Rabatt $63, lag er vor dem Sale bei $63 ÷ 0.70 = $90. Verlockend ist die Abkürzung $63 × 1.30, aber die ergibt $81.90. Das ist falsch, weil die 30% von $90 abgezogen wurden, nicht von $63.
 
-Das hilft, wenn ein Kassenbon nur den gezahlten Preis zeigt, oder wenn du prüfen willst, ob der „statt“-Preis auf dem Etikett zum reduzierten Preis und zum Prozentsatz passt. Ergibt $90 × 0.70 nicht $63, stimmt eine der drei Zahlen nicht.
+Praktisch ist das, wenn ein Kassenbon nur zeigt, was du gezahlt hast, oder wenn du einen „statt“-Preis auf einem Etikett prüfen willst. Rechne zurück: $90 × 0.70 sollte $63 ergeben. Wenn nicht, stimmt eine der drei Zahlen auf dem Etikett nicht.
 
 ## Ist „Kauf eins, bekomm eins gratis“ dasselbe wie 50% Rabatt?
 
-Nur wenn du zwei Artikel zum gleichen Preis kaufst und beide haben willst. Dann zahlst du einen und bekommst zwei, also 50% Rabatt auf jeden. „Kauf 2, bekomm 1 gratis“ sind 33.3% Rabatt, wenn du drei nimmst, und „Kauf eins, das zweite zum halben Preis“ sind nur 25% Rabatt auf beide. Bei unterschiedlichen Preisen ist meist der günstigere Artikel gratis.
+Nur wenn du zwei Artikel zum gleichen Preis kaufst und auch wirklich beide haben willst. Dann zahlst du einen und gehst mit zweien nach Hause, das sind 50% Rabatt auf jeden. „Kauf 2, bekomm 1 gratis“ sind 33.3% Rabatt, wenn du alle drei nimmst, und „Kauf eins, das zweite zum halben Preis“ sind nur 25% Rabatt auf beide zusammen. Bei unterschiedlichen Preisen ist meist der günstigere Artikel gratis.
 
 <figure class="post-figure">
 <img src="/assets/blog/how-to-calculate-a-discount/de/deals-compared-as-percent-off.webp" width="1600" height="900" alt="Balkendiagramm gängiger Angebote als echter Rabatt in Prozent, wenn du das ganze Angebot nimmst: Kauf eins, bekomm eins gratis 50%, Kauf 2, bekomm 1 gratis 33.3%, 25% Rabatt 25%, Kauf eins, das zweite zum halben Preis 25%, und $20 Rabatt ab $100 Einkauf bei einem Warenkorb von $120 16.7%." loading="lazy" decoding="async">
@@ -124,27 +124,27 @@ Nur wenn du zwei Artikel zum gleichen Preis kaufst und beide haben willst. Dann 
 | 25% Rabatt auf alles | 1 Artikel | 0.75 davon | 25% |
 | $20 Rabatt ab $100 Einkauf (Warenkorb $120) | $120 | $100 | 16.7% |
 
-Der Haken bei Mengenangeboten: Der Rabatt zählt nur, wenn du jeden Artikel gebraucht hast. 50% Rabatt auf zwei Dinge, die du haben wolltest, sind ein guter Preis. Ein „kostenloser“ zweiter Artikel, den du nie benutzt, ist einfach der volle Preis des ersten.
+Der Haken bei Mengenangeboten: Der Rabatt zählt nur, wenn du jeden Artikel auch gebraucht hast. Der halbe Preis für zwei Dinge, die du sowieso kaufen wolltest, ist ein gutes Geschäft. Ein „kostenloser“ zweiter Artikel, der dann im Schrank verstaubt, heißt nur, dass du für den ersten den vollen Preis bezahlt hast.
 
 ## Sind „bis zu 70% Rabatt“ wirklich 70% Rabatt?
 
-„Bis zu 70% Rabatt“ heißt, dass der höchste Rabatt im Sale 70% beträgt. Die meisten Artikel sind in der Regel weniger stark reduziert. Ein reduzierter Preis ist außerdem nur dann eine echte Ersparnis, wenn der „statt“-Preis echt war. In den USA besagen die [Leitlinien der Verbraucherschutzbehörde FTC gegen irreführende Preise](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-233), dass ein früherer Preis einer sein sollte, zu dem der Artikel tatsächlich über einen angemessen langen Zeitraum angeboten wurde.
+Für das meiste im Sale nicht. „Bis zu 70% Rabatt“ heißt, dass der stärkste Nachlass im Sale 70% beträgt, und die meisten Artikel sind weniger reduziert. Ein reduzierter Preis ist außerdem nur dann eine echte Ersparnis, wenn der „statt“-Preis echt war. In den USA besagen die [Leitlinien der Verbraucherschutzbehörde FTC gegen irreführende Preise](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-233), dass ein früherer Preis einer sein sollte, zu dem der Artikel tatsächlich über einen angemessen langen Zeitraum angeboten wurde.
 
-Der Prozentsatz auf dem Etikett ist also ein Ausgangspunkt, nicht die Antwort. Entscheidend ist der Preis, den du zahlst. Vergleiche ihn mit dem, was andere Shops für denselben Artikel verlangen, nicht nur mit dem „statt“-Preis auf demselben Etikett.
+Sieh den Prozentsatz auf dem Etikett also als Ausgangspunkt, nicht als Antwort. Entscheidend ist der Preis, den du zahlst, und der ehrlichste Vergleich ist, was andere Shops für denselben Artikel verlangen, nicht der „statt“-Preis, der gleich daneben steht.
 
 ## Welche Fehler führen zu einem falschen reduzierten Preis?
 
-Vier Fehler stecken hinter den meisten falschen Ergebnissen: kombinierte Rabatte addieren, durch den reduzierten Preis teilen, zum Zurückrechnen multiplizieren und den ursprünglichen Preis besteuern. Jeder davon macht bei einer Jacke für $120 ein paar Dollar aus, bei einem Sofa oder einem Laptop deutlich mehr.
+Vier Fehler stecken hinter den meisten falschen Ergebnissen: kombinierte Rabatte addieren, durch den reduzierten Preis teilen, zum Zurückrechnen multiplizieren und den ursprünglichen Preis besteuern. Bei einer Jacke für $120 kostet dich jeder davon ein paar Dollar. Bei einem Sofa oder einem Laptop sind es schnell deutlich mehr.
 
-1. **Kombinierte Rabatte addieren.** 25% und 10% ergeben 32.5%, nicht 35%. Ziehe den zweiten Rabatt vom reduzierten Preis ab.
-2. **Durch den falschen Preis teilen.** Von $80 auf $56 sind 30% Rabatt. Die $24 durch $56 zu teilen ergibt 42.9%.
+1. **Kombinierte Rabatte addieren.** 25% und 10% ergeben 32.5%, nicht 35%. Der zweite Rabatt geht vom reduzierten Preis ab.
+2. **Durch den falschen Preis teilen.** Von $80 auf $56 sind 30% Rabatt. Teilst du die $24 stattdessen durch $56, kommst du auf 42.9%.
 3. **Falsch zurückrechnen.** $63 nach 30% Rabatt kommen von $63 ÷ 0.70 = $90, nicht von $63 × 1.30 = $81.90.
-4. **Den ursprünglichen Preis besteuern.** Die Steuer auf unseren Warenkorb beträgt $6.48 auf $81, nicht $9.60 auf $120, es sei denn, ein Herstellergutschein wird in deinem Bundesstaat anders besteuert.
+4. **Den ursprünglichen Preis besteuern.** Die Steuer auf unseren Warenkorb beträgt $6.48 auf $81, nicht $9.60 auf $120. Die Ausnahme ist ein Herstellergutschein in einem Bundesstaat, der ihn anders besteuert.
 
 ## Wie kann man einen Rabatt schnell überprüfen?
 
-Öffne den [Rabattrechner](/tools/discount-calculator/?price=120&off=25&off2=10&tax=8&cur=USD#tool). Über diesen Link ist die Jacke aus diesem Ratgeber schon eingetragen. Er zeigt den Preis nach jedem Rabatt, die Steuer und deine gesamte Ersparnis, mit jedem Schritt ausgeschrieben. Die Rechnung läuft in deinem Browser, und eine Anmeldung gibt es nicht.
+Dieser Link öffnet den [Rabattrechner](/tools/discount-calculator/?price=120&off=25&off2=10&tax=8&cur=USD#tool), in dem die Jacke aus diesem Ratgeber schon eingetragen ist. Er zeigt den Preis nach jedem Rabatt, die Steuer und wie viel du gespart hast, mit jedem Schritt ausgeschrieben. Alles läuft in deinem Browser, und anmelden musst du dich nirgends.
 
-Für die Steuer allein schlägt der [Umsatzsteuerrechner](/tools/sales-tax-calculator/) die Steuer auf jeden Preis auf oder rechnet sie heraus. Wenn Kassenbon und deine eigene Rechnung nicht übereinstimmen, prüfe die Reihenfolge der Gutscheine und ob die Steuer vor oder nach ihnen berechnet wurde. Fast immer liegt es an einem dieser beiden Punkte.
+Für die Steuer allein schlägt der [Umsatzsteuerrechner](/tools/sales-tax-calculator/) die Steuer auf jeden Preis auf oder rechnet sie heraus. Und wenn dein Kassenbon und deine eigene Rechnung nicht übereinstimmen, schau dir zwei Dinge an: in welcher Reihenfolge die Gutscheine abgezogen wurden und ob die Steuer vor oder nach ihnen berechnet wurde. Fast immer liegt es an einem davon.
 
 — **Abu Umair**
