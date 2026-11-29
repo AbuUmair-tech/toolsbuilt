@@ -372,8 +372,16 @@ module.exports = function(eleventyConfig) {
   });
 
 
-  function slugifyHeading(text) {
+  // Heading text comes from rendered HTML, so quotes and ampersands arrive as entities
+  function decodeEntities(text) {
     return text
+      .replace(/&quot;/g, '"').replace(/&#0*39;|&#x0*27;|&apos;/gi, "'")
+      .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ')
+      .replace(/&amp;/g, '&');
+  }
+
+  function slugifyHeading(text) {
+    return decodeEntities(text)
       .toLowerCase()
       .replace(/<[^>]*>/g, '')
       // Letters and digits of any script stay, so Urdu or Hindi headings get usable ids
@@ -401,7 +409,8 @@ module.exports = function(eleventyConfig) {
       const level = parseInt(match[1].slice(1), 10);
       const attrs = match[2];
       const rawText = match[3];
-      const text = rawText.replace(/<[^>]*>/g, '').trim();
+      // Plain text: the template escapes it once when it prints the link
+      const text = decodeEntities(rawText.replace(/<[^>]*>/g, '').trim());
       const idMatch = attrs.match(/id=["']([^"']+)["']/i);
       const id = idMatch ? idMatch[1] : slugifyHeading(text);
       toc.push({ level, text, id });

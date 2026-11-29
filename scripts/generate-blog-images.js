@@ -111,6 +111,8 @@ function context(lang) {
     // Text with Arabic-script words is laid out right to left, where text-anchor "start" is the
     // right edge
     const rtlText = rtl && !o.ltr && /[\u0590-\u08FF\uFB50-\uFEFF]/.test(s);
+    // Dollar amounts inside right-to-left text keep their order ("$39", not "39$")
+    if (rtlText) s = s.replace(/[\u200E]?([\u2212+]?\$[\d,]+(?:\.\d+)?)[\u200E]?/g, '\u2066$1\u2069');
     const a = rtlText ? flip[edge] : edge;
     const room = o.max || (anchor === 'middle' ? W - 112 : anchor === 'end' ? x - 56 : (o.frameW || W) - 56 - x);
     const min = size * 0.62;
@@ -509,6 +511,96 @@ async function gpaImages({ rtl, S, has, t, legend, frame }) {
   return out;
 }
 
+// --------------------------------------------------------------- post 6: discounts
+async function discountImages({ rtl, S, t, legend, frame }) {
+  const out = {};
+  const k = 'discount.';
+  const usd = (n, d = 2) => '$' + num(n, Number.isInteger(n) && d === 2 ? 0 : d);
+  const basket = Discount.calculateDiscount(120, 25, { stackedDiscountPercent: 10, taxPercent: 8 });
+
+  // 1. Waterfall from the tag price to the receipt
+  const base = 530, top = 180, vmax = 130, sy = v => base - v / vmax * (base - top);
+  const colW = 150, step = 205, x0 = 110;
+  const X = (i) => (rtl ? W - (x0 + i * step) - colW : x0 + i * step);
+  const cols = [
+    { label: S(k + 'checkout.tag'), from: 0, to: 120, color: C.faint, value: usd(120) },
+    { label: S(k + 'checkout.sale', { pct: '25%' }), from: basket.subtotalAfterPrimary, to: 120, color: C.orange, value: '−' + usd(basket.primarySavings) },
+    { label: S(k + 'checkout.code', { pct: '10%' }), from: basket.priceAfterDiscounts, to: basket.subtotalAfterPrimary, color: C.orange, value: '−' + usd(basket.stackedSavings) },
+    { label: S(k + 'checkout.tax', { pct: '8%' }), from: basket.priceAfterDiscounts, to: basket.finalPrice, color: C.purple, value: '+' + usd(basket.taxAmount) },
+    { label: S(k + 'checkout.pay'), from: 0, to: basket.finalPrice, color: C.green, value: usd(basket.finalPrice) }
+  ];
+  let g1 = '';
+  for (const v of [0, 40, 80, 120]) {
+    g1 += `<line x1="96" y1="${sy(v)}" x2="${W - 60}" y2="${sy(v)}" stroke="${C.grid}" stroke-width="2"/>`;
+    g1 += await t(rtl ? W - 84 : 84, sy(v) + 7, usd(v), { size: 18, fill: C.faint, anchor: rtl ? 'start' : 'end', fixed: true, max: 70 });
+  }
+  for (const [i, c] of cols.entries()) {
+    const x = X(i);
+    g1 += `<rect x="${x}" y="${sy(c.to)}" width="${colW}" height="${sy(c.from) - sy(c.to)}" rx="8" fill="${c.color}"/>`;
+    // Dotted line carrying the running price to the next column
+    if (i < cols.length - 1) {
+      const level = i === 0 ? 120 : i === 1 ? basket.subtotalAfterPrimary : i === 2 ? basket.priceAfterDiscounts : basket.finalPrice;
+      const nx = X(i + 1);
+      const [a, b] = rtl ? [nx + colW, x] : [x + colW, nx];
+      g1 += `<line x1="${a}" y1="${sy(level)}" x2="${b}" y2="${sy(level)}" stroke="${C.faint}" stroke-width="2" stroke-dasharray="5 5"/>`;
+    }
+    g1 += await t(x + colW / 2, sy(c.to) - 14, c.value, { size: 24, weight: 800, fill: c.color, anchor: 'middle', fixed: true });
+    g1 += await t(x + colW / 2, base + 34, c.label, { size: 19, weight: 600, fill: C.text, anchor: 'middle', fixed: true, max: step - 16 });
+  }
+  out['checkout-from-tag-to-receipt'] = await frame(S(k + 'checkout.title'), S(k + 'checkout.subtitle', { saved: usd(basket.totalSavings), pct: `${basket.totalSavingsPercent}%` }), `
+  ${g1}
+  ${await t(56, 614, S(k + 'checkout.note'), { size: 20, fill: C.muted, max: W - 112 - 190 })}`);
+
+  // 2. The order of a percentage and a fixed coupon
+  const pctFirst = 120 * 0.75 - 20, couponFirst = (120 - 20) * 0.75;
+  const BX = (x, w) => (rtl ? W - x - w : x);
+  const arrow = (x1, x2, y) => {
+    const [a, b] = rtl ? [W - x1, W - x2] : [x1, x2];
+    const dirn = b > a ? 1 : -1;
+    return `<line x1="${a}" y1="${y}" x2="${b - dirn * 14}" y2="${y}" stroke="${C.muted}" stroke-width="4"/><polygon points="${b},${y} ${b - dirn * 18},${y - 10} ${b - dirn * 18},${y + 10}" fill="${C.muted}"/>`;
+  };
+  const priceBox = async (x, y, value, fill, stroke, color) => `
+  <rect x="${BX(x, 170)}" y="${y}" width="170" height="84" rx="16" fill="${fill}" stroke="${stroke}" stroke-width="2"/>
+  ${await t(rtl ? W - x - 85 : x + 85, y + 54, usd(value), { size: 32, weight: 800, fill: color, anchor: 'middle', fixed: true })}`;
+  const path2 = async (y, head, firstLabel, mid, secondLabel, end, color, tint) => `
+  ${await t(56, y - 22, head, { size: 23, weight: 800, fill: color, max: W - 112 })}
+  ${await priceBox(56, y, 120, C.bg, C.border, C.text)}
+  ${arrow(236, 446, y + 42)}
+  ${await t(rtl ? W - 341 : 341, y + 28, firstLabel, { size: 19, weight: 600, fill: C.muted, anchor: 'middle', fixed: true, max: 196 })}
+  ${await priceBox(456, y, mid, C.bg, C.border, C.text)}
+  ${arrow(636, 846, y + 42)}
+  ${await t(rtl ? W - 741 : 741, y + 28, secondLabel, { size: 19, weight: 600, fill: C.muted, anchor: 'middle', fixed: true, max: 196 })}
+  ${await priceBox(856, y, end, tint, color, color)}`;
+  out['coupon-order-matters'] = await frame(S(k + 'order.title'), S(k + 'order.subtitle'), `
+  ${await path2(200, S(k + 'order.percentFirst'), S(k + 'order.pct', { pct: '25%' }), 90, S(k + 'order.coupon', { amount: usd(20) }), pctFirst, C.green, C.greenTint)}
+  ${await path2(400, S(k + 'order.couponFirst'), S(k + 'order.coupon', { amount: usd(20) }), 100, S(k + 'order.pct', { pct: '25%' }), couponFirst, C.orange, C.orangeTint)}
+  ${await t(56, 590, S(k + 'order.note', { diff: usd(couponFirst - pctFirst) }), { size: 22, weight: 600, max: W - 112 - 190 })}`);
+
+  // 3. Deals as a real percentage off, when you take the whole deal
+  const deals = [
+    { key: 'bogo', pct: 50 },
+    { key: 'b2g1', pct: 100 / 3 },
+    { key: 'flat25', pct: 25 },
+    { key: 'bogoHalf', pct: 25 },
+    { key: 'spend', pct: 20 / 120 * 100 }
+  ];
+  const nX = 440, nMax = 560;
+  let bars = '';
+  for (const [i, d] of deals.entries()) {
+    const y = 150 + i * 82;
+    const len = d.pct / 60 * nMax;
+    const color = d.pct >= 50 ? C.green : d.pct >= 30 ? C.blue : d.pct >= 25 ? C.purple : C.orange;
+    bars += await t(56, y + 26, S(k + 'deals.' + d.key), { size: 22, weight: 700, max: nX - 76 });
+    bars += await t(56, y + 52, S(k + 'deals.' + d.key + 'Take'), { size: 17, fill: C.muted, max: nX - 76 });
+    bars += `<rect x="${rtl ? W - nX - len : nX}" y="${y + 6}" width="${len}" height="44" rx="10" fill="${color}"/>`;
+    bars += await t(nX + len + 14, y + 38, `${d.pct.toFixed(1).replace(/\.0$/, '')}%`, { size: 24, weight: 800, fill: color, ltr: true });
+  }
+  out['deals-compared-as-percent-off'] = await frame(S(k + 'deals.title'), S(k + 'deals.subtitle'), `
+  ${bars}
+  ${await t(56, 612, S(k + 'deals.note'), { size: 21, weight: 600, max: W - 112 - 190 })}`);
+  return out;
+}
+
 // --------------------------------------------------------------- Open Graph cards (1200x630)
 async function ogCard({ t, lang }, kicker, lines, sub, accent) {
   const o = { frameW: 1200, max: 1040 };
@@ -541,6 +633,10 @@ const POSTS = {
   'how-to-calculate-gpa-and-cgpa': {
     images: gpaImages,
     og: (c) => ogCard(c, c.S('og.gpa.kicker'), [c.S('og.gpa.line1'), c.S('og.gpa.line2')], c.S('og.gpa.sub'), '#14b8a6')
+  },
+  'how-to-calculate-a-discount': {
+    images: discountImages,
+    og: (c) => ogCard(c, c.S('og.discount.kicker'), [c.S('og.discount.line1'), c.S('og.discount.line2')], c.S('og.discount.sub'), '#ef4444')
   },
   'welcome-to-toolsbuilt': {
     images: welcomeImages,
