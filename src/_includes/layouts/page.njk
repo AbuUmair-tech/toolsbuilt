@@ -30,7 +30,9 @@ layout: layouts/base.njk
     "@type": "Organization",
     "name": "ToolsBuilt",
     "url": "https://toolsbuilt.com/",
-    "logo": "https://toolsbuilt.com/assets/img/favicon.svg"
+    "logo": "https://toolsbuilt.com/assets/img/favicon.svg",
+    "email": "{{ site.contactEmail }}",
+    "sameAs": {{ [site.social.facebook, site.social.linkedin, site.social.tiktok] | jsonStr | safe }}
   }
   </script>
   {% endif %}
