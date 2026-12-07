@@ -30,8 +30,9 @@ updated: 2026-11-23
       <h2 id="author">{{ 'content.author.heading' | pt }}</h2>
       <p>{{ 'content.author.p1' | pt }}</p>
       <p>{{ 'content.author.p2' | pt }}</p>
+      <p>{{ 'content.author.p3' | pt }}</p>
       {% if site.authorSameAs and site.authorSameAs.length %}
-      {% set profileLinks %}{% for link in site.authorSameAs %}<a href="{{ link }}" rel="me noopener" target="_blank">{% if "github.com" in link %}GitHub{% elif "linkedin.com" in link %}LinkedIn{% else %}{{ link }}{% endif %}</a>{% if not loop.last %}{% if loop.revindex == 2 %}{{ 'links.lastSeparator' | pt }}{% else %}{{ 'links.separator' | pt }}{% endif %}{% endif %}{% endfor %}{% endset %}
+      {% set profileLinks %}{% for link in site.authorSameAs %}<a href="{{ link }}" rel="me noopener" target="_blank">{% if "github.com" in link %}GitHub{% elif "linkedin.com" in link %}LinkedIn{% elif "wrenconvert.com" in link %}WrenConvert{% else %}{{ link }}{% endif %}</a>{% if not loop.last %}{% if loop.revindex == 2 %}{{ 'links.lastSeparator' | pt }}{% else %}{{ 'links.separator' | pt }}{% endif %}{% endif %}{% endfor %}{% endset %}
       <p>{{ 'links.findOn' | pt({ author: site.authorName, links: profileLinks | safe }) }}</p>
       {% endif %}
 
