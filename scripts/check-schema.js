@@ -7,9 +7,9 @@
  * 2. Proper Schema.org shapes (WebSite, Organization, WebApplication, BreadcrumbList, ItemList, FAQPage, CollectionPage, BlogPosting, Blog, ProfilePage)
  * 3. DOM-Schema parity (page title / H1 matches schema name; description matches)
  * 4. Zero fabricated data: fails on aggregateRating, reviewCount, ratingValue, review, award
- * 5. E-E-A-T: WebApplication author is the site's Person (name, url, sameAs from site.json),
+ * 5. E-E-A-T: WebApplication author is the site's maker, an Organization (name, url, sameAs from site.json),
  *    publisher is the ToolsBuilt Organization with a logo, isAccessibleForFree is true;
- *    /about/ has a ProfilePage whose mainEntity is that Person
+ *    /about/ has a ProfilePage whose mainEntity is that Organization
  * 6. Every <time datetime> is an ISO date, and canonical URLs carry no query string
  */
 
@@ -20,10 +20,10 @@ const SITE_DIR = path.resolve(__dirname, '..', '_site');
 const SITE = require(path.resolve(__dirname, '..', 'src', '_data', 'site.json'));
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}(T[\d:.]+(Z|[+-]\d{2}:?\d{2})?)?$/;
 
-// Person must match site.json: name, absolute url, sameAs array of absolute URLs
+// The maker (an Organization) must match site.json: name, absolute url, sameAs array of absolute URLs
 function personErrors(person, where) {
   const errors = [];
-  if (!person || person['@type'] !== 'Person') return [`${where} must be a Person`];
+  if (!person || person['@type'] !== 'Organization') return [`${where} must be an Organization`];
   if (person.name !== SITE.authorName) errors.push(`${where}.name should be "${SITE.authorName}", got "${person.name}"`);
   if (person.url !== SITE.authorUrl) errors.push(`${where}.url should be "${SITE.authorUrl}", got "${person.url}"`);
   const expectedSameAs = SITE.authorSameAs || [];
@@ -315,7 +315,7 @@ function checkSchema() {
             totalErrors++;
           }
           if (item.mainEntity && (!item.mainEntity.description || !Array.isArray(item.mainEntity.knowsAbout) || !item.mainEntity.knowsAbout.length)) {
-            console.error(`❌ ${relPath}: ProfilePage Person needs description and knowsAbout`);
+            console.error(`❌ ${relPath}: ProfilePage mainEntity needs description and knowsAbout`);
             totalErrors++;
           }
         } else if (type === 'Blog') {

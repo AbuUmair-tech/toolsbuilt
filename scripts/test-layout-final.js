@@ -234,7 +234,7 @@ async function run() {
 
     // Verify Byline
     const byline = await page.textContent('.tool-byline');
-    assert(byline.includes('By Abu Umair'), 'Byline displays author Abu Umair');
+    assert(byline.includes('By Mozvel'), 'Byline displays author Mozvel');
     assert(!byline.includes('TODO_'), 'Byline contains no TODO_ placeholder');
     const hasTimeTag = await page.locator('.tool-byline time[datetime]').count();
     assert(hasTimeTag >= 1, 'Byline contains machine-readable time element with datetime');
