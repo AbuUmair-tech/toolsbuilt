@@ -5,7 +5,7 @@ shortTitle: "Welcome to ToolsBuilt"
 description: "ToolsBuilt is a free set of 50 calculators and web tools in 9 languages. No sign-up and no ads, and your numbers are worked out inside your own browser."
 date: 2026-10-24
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "About ToolsBuilt"
 tool: "password-generator"
 relatedTools:
@@ -104,7 +104,7 @@ That last point matters most for money. A loan calculator can tell you what a gi
 
 ## Who builds ToolsBuilt?
 
-ToolsBuilt is built and maintained by one person, [Abu Umair](/about/#author), who builds the tools and looks after the guides and explanations on every page. The site is a static website made with [Eleventy](https://www.11ty.dev/) and plain JavaScript, with no heavy frameworks, and it is hosted on GitHub Pages. The full source code is [public on GitHub](https://github.com/AbuUmair-tech/toolsbuilt).
+ToolsBuilt is built and maintained by [Mozvel](https://mozvel.odoo.com/), a small studio that builds the tools and looks after the guides and explanations on every page. The site is a static website made with [Eleventy](https://www.11ty.dev/) and plain JavaScript, with no heavy frameworks, and it is hosted on GitHub Pages. The full source code is [public on GitHub](https://github.com/AbuUmair-tech/toolsbuilt).
 
 Keeping the code public is part of the privacy promise. You do not have to take my word that a tool runs in your browser: anyone who reads JavaScript can open the tool's code and see exactly how it works out its answer.
 
@@ -120,4 +120,4 @@ More tools will be added where people ask for them, and existing tools will keep
 
 Thanks for visiting. I hope ToolsBuilt saves you some time.
 
-— **Abu Umair**
+— **Mozvel**

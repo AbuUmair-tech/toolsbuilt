@@ -5,7 +5,7 @@ shortTitle: "EMI de empréstimo no Paquistão"
 description: "Calcule a parcela do seu empréstimo com a fórmula da EMI, passo a passo em rupias, e veja como prazo, KIBOR e pagamentos extras mudam o que você paga."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guia de finanças"
 tool: "loan-emi-calculator"
 relatedTools:

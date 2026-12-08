@@ -5,7 +5,7 @@ shortTitle: "مرحبًا بك في ToolsBuilt"
 description: "ToolsBuilt مجموعة مجانية من 50 حاسبة وأداة ويب بـ 9 لغات، بلا تسجيل ولا إعلانات، وتُحسب أرقامك داخل متصفحك أنت دون إرسالها إلى أي خادم."
 date: 2026-10-24
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "عن ToolsBuilt"
 tool: "password-generator"
 relatedTools:
@@ -104,7 +104,7 @@ ToolsBuilt موقع لأدوات أحادية الغرض: حاسبات ومحو�
 
 ## من يبني ToolsBuilt؟
 
-يبني ToolsBuilt ويديره شخص واحد هو [Abu Umair](/about/#author)، الذي يبني الأدوات ويعتني بالأدلة والشروح في كل صفحة. والموقع موقع ثابت مبني بـ [Eleventy](https://www.11ty.dev/) وJavaScript بسيطة، بلا أطر عمل ثقيلة، ومستضاف على GitHub Pages. والكود المصدري كاملًا [منشور علنًا على GitHub](https://github.com/AbuUmair-tech/toolsbuilt).
+يبني ToolsBuilt ويديره [Mozvel](https://mozvel.odoo.com/)، وهو استوديو صغير يبني الأدوات ويعتني بالأدلة والشروح في كل صفحة. والموقع موقع ثابت مبني بـ [Eleventy](https://www.11ty.dev/) وJavaScript بسيطة، بلا أطر عمل ثقيلة، ومستضاف على GitHub Pages. والكود المصدري كاملًا [منشور علنًا على GitHub](https://github.com/AbuUmair-tech/toolsbuilt).
 
 وإتاحة الكود للجميع جزء من وعد الخصوصية. فلا يلزمك أن تصدّق كلامي بأن الأداة تعمل في متصفحك: يستطيع أي شخص يقرأ JavaScript أن يفتح كود الأداة ويرى بالضبط كيف تحسب إجابتها.
 
@@ -120,4 +120,4 @@ ToolsBuilt موقع لأدوات أحادية الغرض: حاسبات ومحو�
 
 شكرًا لزيارتك. أرجو أن يوفّر عليك ToolsBuilt بعض الوقت.
 
-— **Abu Umair**
+— **Mozvel**

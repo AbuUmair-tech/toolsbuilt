@@ -5,7 +5,7 @@ shortTitle: "Como calcular sua nota"
 description: "Calcule sua média ponderada pelo plano de ensino e descubra a nota exata que precisa tirar na prova final. Passo a passo, com números reais e erros comuns."
 date: 2026-11-19
 updated: 2026-11-19
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guia do estudante"
 tool: "grade-calculator"
 relatedTools:
@@ -146,4 +146,4 @@ Seus números ficam no seu navegador, e não há cadastro. Se a sua escola dá a
 
 Uma última coisa: a nota que vale é a do boletim oficial. Se a sua conta não bater com a do portal do aluno, pergunte ao professor como ele distribui os pesos. É uma pergunta justa, e a resposta costuma explicar a diferença.
 
-— **Abu Umair**
+— **Mozvel**

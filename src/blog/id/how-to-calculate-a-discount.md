@@ -5,7 +5,7 @@ shortTitle: "Cara menghitung diskon"
 description: "Hitung harga akhir, persen diskon, kupon bertingkat, dan pajak di kasir langkah demi langkah dengan satu keranjang nyata, plus promo beli satu gratis satu."
 date: 2026-11-29
 updated: 2026-11-29
-author: "Abu Umair"
+author: "Mozvel"
 category: "Panduan belanja"
 tool: "discount-calculator"
 relatedTools:
@@ -147,4 +147,4 @@ Tautan ini membuka [kalkulator diskon](/tools/discount-calculator/?price=120&off
 
 Untuk pajak saja, [kalkulator pajak penjualan](/tools/sales-tax-calculator/) bisa menambahkan atau mengeluarkan pajak dari harga berapa pun. Dan kalau struk tidak cocok dengan hitungan Anda sendiri, cek dua hal: urutan kupon dipasang, dan apakah pajak dihitung sebelum atau sesudahnya. Hampir selalu penyebabnya salah satu dari keduanya.
 
-— **Abu Umair**
+— **Mozvel**

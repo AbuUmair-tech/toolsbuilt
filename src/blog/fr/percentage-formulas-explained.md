@@ -5,7 +5,7 @@ shortTitle: "Formules de pourcentage"
 description: "Les formules de pourcentage pour les notes d'examen, les remises et les hausses ou baisses de prix, chacune détaillée pas à pas, et les erreurs à éviter."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guide de maths"
 tool: "percentage-calculator"
 relatedTools:

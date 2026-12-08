@@ -5,7 +5,7 @@ shortTitle: "Cómo calcular el GPA y el CGPA"
 description: "Calcula el GPA de tu semestre con notas y créditos, luego tu CGPA acumulado y el GPA que necesitas el próximo semestre. Paso a paso, con números reales."
 date: 2026-11-22
 updated: 2026-11-22
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guía para estudiantes"
 tool: "gpa-calculator"
 relatedTools:
@@ -144,4 +144,4 @@ Abre la [calculadora de GPA](/tools/gpa-calculator/), añade cada asignatura con
 
 Si en alguna asignatura te queda un examen final, la guía sobre [cómo calcular tu nota](/blog/how-to-calculate-your-grade/) explica cómo saber qué nota necesitas en esa asignatura. Si tu certificado de notas y tu propio cálculo no coinciden, pregunta en tu departamento cómo cuentan las asignaturas repetidas y los laboratorios. Casi siempre la diferencia está en una de esas dos cosas.
 
-— **Abu Umair**
+— **Mozvel**

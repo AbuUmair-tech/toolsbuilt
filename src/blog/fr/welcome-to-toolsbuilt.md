@@ -5,7 +5,7 @@ shortTitle: "Bienvenue sur ToolsBuilt"
 description: "ToolsBuilt réunit 50 calculateurs et outils web gratuits en 9 langues. Sans inscription ni publicité, vos chiffres sont calculés dans votre navigateur."
 date: 2026-10-24
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "À propos de ToolsBuilt"
 tool: "password-generator"
 relatedTools:
@@ -104,7 +104,7 @@ Ce dernier point compte surtout quand il s'agit d'argent. Un calculateur de prê
 
 ## Qui construit ToolsBuilt ?
 
-ToolsBuilt est construit et maintenu par une seule personne, [Abu Umair](/about/#author), qui crée les outils et s'occupe des guides et des explications de chaque page. Il s'agit d'un site statique réalisé avec [Eleventy](https://www.11ty.dev/) et du JavaScript simple, sans framework lourd, et il est hébergé sur GitHub Pages. L'intégralité du code source est [publique sur GitHub](https://github.com/AbuUmair-tech/toolsbuilt).
+ToolsBuilt est construit et maintenu par [Mozvel](https://mozvel.odoo.com/), un petit studio qui crée les outils et s'occupe des guides et des explications de chaque page. Il s'agit d'un site statique réalisé avec [Eleventy](https://www.11ty.dev/) et du JavaScript simple, sans framework lourd, et il est hébergé sur GitHub Pages. L'intégralité du code source est [publique sur GitHub](https://github.com/AbuUmair-tech/toolsbuilt).
 
 Rendre le code public fait partie de la promesse de confidentialité. Vous n'avez pas à me croire sur parole quand je dis qu'un outil fonctionne dans votre navigateur : toute personne qui sait lire du JavaScript peut ouvrir le code de l'outil et voir exactement comment il calcule sa réponse.
 
@@ -120,4 +120,4 @@ De nouveaux outils seront ajoutés là où on en demande, et les outils existant
 
 Merci de votre visite. J'espère que ToolsBuilt vous fera gagner du temps.
 
-— **Abu Umair**
+— **Mozvel**

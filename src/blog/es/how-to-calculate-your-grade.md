@@ -5,7 +5,7 @@ shortTitle: "Cómo calcular tu nota"
 description: "Calcula tu nota ponderada según el programa y la nota exacta que necesitas en el examen final. Paso a paso, con números reales y errores comunes."
 date: 2026-11-19
 updated: 2026-11-19
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guía para estudiantes"
 tool: "grade-calculator"
 relatedTools:
@@ -146,4 +146,4 @@ Tus números se quedan en tu navegador y no hace falta registrarse. Si en tu cen
 
 Una última cosa: la nota que cuenta es la del registro oficial. Si tu cálculo y el portal no coinciden, pregunta a tu profesor cómo pondera las categorías. Es una pregunta razonable, y la respuesta suele explicar la diferencia.
 
-— **Abu Umair**
+— **Mozvel**

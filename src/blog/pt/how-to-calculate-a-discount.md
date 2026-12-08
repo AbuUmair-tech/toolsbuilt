@@ -5,7 +5,7 @@ shortTitle: "Como calcular um desconto"
 description: "Calcule o preço com desconto, a porcentagem, cupons acumulados e o imposto no caixa. Passo a passo com uma compra real, o leve 2, pague 1 e o preço cheio."
 date: 2026-11-29
 updated: 2026-11-29
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guia de compras"
 tool: "discount-calculator"
 relatedTools:
@@ -147,4 +147,4 @@ Este link abre a [calculadora de desconto](/tools/discount-calculator/?price=120
 
 Para o imposto sozinho, a [calculadora de imposto sobre vendas](/tools/sales-tax-calculator/) soma ou tira o imposto de qualquer preço. E quando o recibo e a sua própria conta não batem, olhe duas coisas: a ordem em que os cupons entraram e se o imposto foi calculado antes ou depois deles. Quase sempre é uma dessas duas.
 
-— **Abu Umair**
+— **Mozvel**

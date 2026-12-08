@@ -5,7 +5,7 @@ shortTitle: "Cómo calcular un descuento"
 description: "Calcula el precio final, el porcentaje de descuento, los cupones acumulados y el impuesto. Paso a paso con una compra real, ofertas y el precio original."
 date: 2026-11-29
 updated: 2026-11-29
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guía de compras"
 tool: "discount-calculator"
 relatedTools:
@@ -147,4 +147,4 @@ Este enlace abre la [calculadora de descuentos](/tools/discount-calculator/?pric
 
 Para el impuesto por separado, la [calculadora de impuesto sobre las ventas](/tools/sales-tax-calculator/) suma o quita el impuesto de cualquier precio. Y cuando el recibo no cuadra con tu propia cuenta, fíjate en dos cosas: en qué orden se aplicaron los cupones y si el impuesto se calculó antes o después de ellos. Casi siempre es una de esas dos.
 
-— **Abu Umair**
+— **Mozvel**

@@ -5,7 +5,7 @@ shortTitle: "Fórmulas de porcentaje"
 description: "Fórmulas de porcentaje para calificaciones, descuentos y subidas o bajadas de precio, resueltas paso a paso, y los errores que dan resultados erróneos."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guía de matemáticas"
 tool: "percentage-calculator"
 relatedTools:

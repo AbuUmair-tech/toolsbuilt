@@ -5,7 +5,7 @@ shortTitle: "Rumus persentase"
 description: "Rumus persentase untuk nilai ujian, diskon belanja, serta kenaikan atau penurunan harga, dihitung langkah demi langkah, plus kesalahan yang sering terjadi."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Panduan matematika"
 tool: "percentage-calculator"
 relatedTools:

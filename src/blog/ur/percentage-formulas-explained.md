@@ -5,7 +5,7 @@ shortTitle: "فیصد کے فارمولے"
 description: "امتحانی نمبروں، دکانوں کے ڈسکاؤنٹ اور قیمتوں میں اضافے یا کمی کے لیے فیصد کے فارمولے، ہر ایک مرحلہ وار حل کے ساتھ، اور وہ غلطیاں جو غلط جواب دیتی ہیں۔"
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "ریاضی گائیڈ"
 tool: "percentage-calculator"
 relatedTools:

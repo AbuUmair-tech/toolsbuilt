@@ -5,7 +5,7 @@ shortTitle: "Cuota EMI en Pakistán"
 description: "Calcula la cuota mensual de tu préstamo con la fórmula EMI, paso a paso en rupias, y mira cómo cambian tu pago el plazo, el KIBOR y los pagos extra."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guía de finanzas"
 tool: "loan-emi-calculator"
 relatedTools:

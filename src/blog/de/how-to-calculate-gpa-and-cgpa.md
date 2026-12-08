@@ -5,7 +5,7 @@ shortTitle: "GPA und CGPA berechnen"
 description: "Berechne deinen Semester-GPA aus Noten und Credits, dann deinen CGPA und den GPA, den du nächstes Semester brauchst. Schritt für Schritt mit echten Zahlen."
 date: 2026-11-22
 updated: 2026-11-22
-author: "Abu Umair"
+author: "Mozvel"
 category: "Ratgeber Schule & Studium"
 tool: "gpa-calculator"
 relatedTools:
@@ -144,4 +144,4 @@ Vier Fehler stecken hinter den meisten falschen Ergebnissen: Noten ohne Credits 
 
 Steht in einem Kurs noch die Abschlussprüfung aus, zeigt dir der Ratgeber [Note berechnen](/blog/how-to-calculate-your-grade/), welches Ergebnis du in diesem Kurs brauchst. Wenn dein Ergebnisblatt und deine eigene Rechnung nicht übereinstimmen, frag in deinem Fachbereich nach, wie wiederholte Kurse und Labore gezählt werden. Meistens liegt es an einem dieser beiden Punkte.
 
-— **Abu Umair**
+— **Mozvel**

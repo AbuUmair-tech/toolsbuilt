@@ -5,7 +5,7 @@ shortTitle: "Willkommen bei ToolsBuilt"
 description: "ToolsBuilt bietet 50 kostenlose Rechner und Web-Tools in 9 Sprachen. Ohne Anmeldung und Werbung, deine Zahlen werden in deinem eigenen Browser berechnet."
 date: 2026-10-24
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Über ToolsBuilt"
 tool: "password-generator"
 relatedTools:
@@ -104,7 +104,7 @@ Der letzte Punkt ist vor allem bei Geld wichtig. Ein Kreditrechner kann dir sage
 
 ## Wer baut ToolsBuilt?
 
-ToolsBuilt wird von einer einzigen Person gebaut und gepflegt: [Abu Umair](/about/#author), der die Tools entwickelt und sich um die Ratgeber und Erklärungen auf jeder Seite kümmert. Die Website ist eine statische Seite, erstellt mit [Eleventy](https://www.11ty.dev/) und reinem JavaScript, ohne schwere Frameworks, und wird auf GitHub Pages gehostet. Der vollständige Quellcode ist [öffentlich auf GitHub](https://github.com/AbuUmair-tech/toolsbuilt).
+ToolsBuilt wird von [Mozvel](https://mozvel.odoo.com/) gebaut und gepflegt, einem kleinen Studio, das die Tools entwickelt und sich um die Ratgeber und Erklärungen auf jeder Seite kümmert. Die Website ist eine statische Seite, erstellt mit [Eleventy](https://www.11ty.dev/) und reinem JavaScript, ohne schwere Frameworks, und wird auf GitHub Pages gehostet. Der vollständige Quellcode ist [öffentlich auf GitHub](https://github.com/AbuUmair-tech/toolsbuilt).
 
 Dass der Code öffentlich ist, gehört zum Datenschutzversprechen. Du musst mir nicht einfach glauben, dass ein Tool in deinem Browser läuft: Jeder, der JavaScript lesen kann, kann den Code des Tools öffnen und genau sehen, wie es sein Ergebnis berechnet.
 
@@ -120,4 +120,4 @@ Neue Tools kommen dort hinzu, wo Nutzer danach fragen, und die bestehenden Tools
 
 Danke für deinen Besuch. Ich hoffe, ToolsBuilt spart dir etwas Zeit.
 
-— **Abu Umair**
+— **Mozvel**

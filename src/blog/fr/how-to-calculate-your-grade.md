@@ -5,7 +5,7 @@ shortTitle: "Calculer sa moyenne"
 description: "Calculez votre moyenne pondérée à partir du plan de cours, puis la note exacte à viser au final. Pas à pas, avec de vrais chiffres et les pièges courants."
 date: 2026-11-19
 updated: 2026-11-19
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guide de l'étudiant"
 tool: "grade-calculator"
 relatedTools:
@@ -146,4 +146,4 @@ Vos notes restent dans votre navigateur, et aucune inscription n'est demandée. 
 
 Un dernier mot : c'est la note du relevé officiel qui compte. Si votre calcul et le portail ne sont pas d'accord, demandez à votre enseignant comment il pondère les catégories. La question est légitime, et la réponse explique généralement l'écart.
 
-— **Abu Umair**
+— **Mozvel**

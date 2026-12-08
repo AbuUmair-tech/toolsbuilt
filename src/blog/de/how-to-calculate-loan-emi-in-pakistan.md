@@ -5,7 +5,7 @@ shortTitle: "Kredit-EMI in Pakistan"
 description: "Berechne deine monatliche Kreditrate mit der EMI-Formel Schritt für Schritt in Rupien und sieh, wie Laufzeit, KIBOR und Sondertilgungen die Kosten ändern."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Finanzratgeber"
 tool: "loan-emi-calculator"
 relatedTools:

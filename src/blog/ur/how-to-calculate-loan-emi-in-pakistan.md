@@ -5,7 +5,7 @@ shortTitle: "پاکستان میں لون EMI"
 description: "EMI فارمولے سے اپنی ماہانہ قسط روپوں میں مرحلہ وار نکالیں، اور دیکھیں کہ مدت، KIBOR کی تبدیلی اور اضافی ادائیگیاں آپ کی کل ادائیگی کیسے بدلتی ہیں۔"
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "مالیاتی گائیڈ"
 tool: "loan-emi-calculator"
 relatedTools:
