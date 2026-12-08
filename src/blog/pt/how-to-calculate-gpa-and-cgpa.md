@@ -5,7 +5,7 @@ shortTitle: "Como calcular GPA e CGPA"
 description: "Calcule o GPA do semestre com conceitos e créditos, depois o CGPA acumulado e o GPA que você precisa no próximo semestre. Passo a passo com números reais."
 date: 2026-11-22
 updated: 2026-11-22
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guia do estudante"
 tool: "gpa-calculator"
 relatedTools:
@@ -144,4 +144,4 @@ Abra a [calculadora de GPA](/tools/gpa-calculator/), adicione cada disciplina co
 
 Se ainda falta uma prova final em alguma disciplina, o guia [como calcular sua nota](/blog/how-to-calculate-your-grade/) mostra como descobrir quanto você precisa tirar nela. Quando o seu boletim e a sua conta não batem, pergunte ao seu departamento como eles contam disciplinas refeitas e laboratórios. Quase sempre é uma dessas duas coisas.
 
-— **Abu Umair**
+— **Mozvel**

@@ -5,7 +5,7 @@ shortTitle: "قسط القرض الشهري في باكستان"
 description: "احسب قسط قرضك الشهري بمعادلة EMI خطوة بخطوة بالروبية، واعرف كيف تغيّر مدة القرض وتقلبات KIBOR والدفعات الإضافية ما تدفعه في النهاية."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "دليل مالي"
 tool: "loan-emi-calculator"
 relatedTools:

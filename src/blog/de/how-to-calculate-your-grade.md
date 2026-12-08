@@ -5,7 +5,7 @@ shortTitle: "Note berechnen"
 description: "Berechne deine gewichtete Note nach Kursplan und die genaue Punktzahl, die du in der Abschlussprüfung brauchst. Mit echten Zahlen und typischen Fehlern."
 date: 2026-11-19
 updated: 2026-11-19
-author: "Abu Umair"
+author: "Mozvel"
 category: "Ratgeber Schule & Studium"
 tool: "grade-calculator"
 relatedTools:
@@ -146,4 +146,4 @@ Deine Zahlen bleiben in deinem Browser, und eine Anmeldung gibt es nicht. Bewert
 
 Zum Schluss noch eins: Es zählt die Note in der offiziellen Notenübersicht. Wenn deine Rechnung und das Portal nicht übereinstimmen, frag deine Lehrkraft, wie sie die Kategorien gewichtet. Das ist eine berechtigte Frage, und die Antwort erklärt den Unterschied meistens.
 
-— **Abu Umair**
+— **Mozvel**

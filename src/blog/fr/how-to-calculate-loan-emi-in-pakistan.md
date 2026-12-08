@@ -5,7 +5,7 @@ shortTitle: "EMI de prêt au Pakistan"
 description: "Calculez la mensualité d'un prêt avec la formule de l'EMI, pas à pas en roupies, et voyez l'effet de la durée, du KIBOR et des remboursements anticipés."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guide finance"
 tool: "loan-emi-calculator"
 relatedTools:

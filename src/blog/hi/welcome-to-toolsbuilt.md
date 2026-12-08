@@ -5,7 +5,7 @@ shortTitle: "ToolsBuilt में स्वागत है"
 description: "ToolsBuilt पर 9 भाषाओं में 50 मुफ़्त कैलकुलेटर और वेब टूल हैं। न साइन-अप, न विज्ञापन, और आपकी संख्याओं का हिसाब आपके अपने ब्राउज़र में ही होता है।"
 date: 2026-10-24
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "ToolsBuilt के बारे में"
 tool: "password-generator"
 relatedTools:
@@ -104,7 +104,7 @@ ToolsBuilt पर 7 श्रेणियों में 50 टूल हैं
 
 ## ToolsBuilt को कौन बनाता है?
 
-ToolsBuilt को एक ही व्यक्ति, [Abu Umair](/about/#author), बनाते और चलाते हैं, जो टूल बनाते हैं और हर पेज की गाइड और समझाने वाले हिस्से भी सँभालते हैं। यह साइट [Eleventy](https://www.11ty.dev/) और सादी JavaScript से बनी एक स्टैटिक वेबसाइट है, बिना किसी भारी फ़्रेमवर्क के, और GitHub Pages पर होस्ट होती है। पूरा सोर्स कोड [GitHub पर सार्वजनिक](https://github.com/AbuUmair-tech/toolsbuilt) है।
+ToolsBuilt को छोटा स्टूडियो [Mozvel](https://mozvel.odoo.com/) बनाता और चलाता है, जो टूल बनाता है और हर पेज की गाइड और समझाने वाले हिस्से भी सँभालता है। यह साइट [Eleventy](https://www.11ty.dev/) और सादी JavaScript से बनी एक स्टैटिक वेबसाइट है, बिना किसी भारी फ़्रेमवर्क के, और GitHub Pages पर होस्ट होती है। पूरा सोर्स कोड [GitHub पर सार्वजनिक](https://github.com/AbuUmair-tech/toolsbuilt) है।
 
 कोड को सार्वजनिक रखना प्राइवेसी के वादे का हिस्सा है। आपको मेरी बात पर भरोसा करने की ज़रूरत नहीं कि टूल आपके ब्राउज़र में चलता है: JavaScript पढ़ सकने वाला कोई भी व्यक्ति टूल का कोड खोलकर देख सकता है कि वह जवाब ठीक-ठीक कैसे निकालता है।
 
@@ -120,4 +120,4 @@ ToolsBuilt को एक ही व्यक्ति, [Abu Umair](/about/#autho
 
 यहाँ आने के लिए शुक्रिया। उम्मीद है ToolsBuilt आपका कुछ समय बचाएगा।
 
-— **Abu Umair**
+— **Mozvel**

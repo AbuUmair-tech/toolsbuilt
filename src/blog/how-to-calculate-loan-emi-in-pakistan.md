@@ -5,7 +5,7 @@ shortTitle: "Loan EMI in Pakistan"
 description: "Work out your monthly loan installment with the EMI formula, step by step in rupees, and see how tenure, KIBOR changes and extra payments change what you pay."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Finance guide"
 tool: "loan-emi-calculator"
 relatedTools:

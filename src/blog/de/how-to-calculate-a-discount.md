@@ -5,7 +5,7 @@ shortTitle: "Rabatt berechnen"
 description: "Berechne Endpreis, Rabatt in Prozent, kombinierte Gutscheine und die Steuer an der Kasse. Schritt für Schritt an einem echten Einkauf, mit Mengenangeboten."
 date: 2026-11-29
 updated: 2026-11-29
-author: "Abu Umair"
+author: "Mozvel"
 category: "Einkaufsratgeber"
 tool: "discount-calculator"
 relatedTools:
@@ -147,4 +147,4 @@ Dieser Link öffnet den [Rabattrechner](/tools/discount-calculator/?price=120&of
 
 Für die Steuer allein schlägt der [Umsatzsteuerrechner](/tools/sales-tax-calculator/) die Steuer auf jeden Preis auf oder rechnet sie heraus. Und wenn dein Kassenbon und deine eigene Rechnung nicht übereinstimmen, schau dir zwei Dinge an: in welcher Reihenfolge die Gutscheine abgezogen wurden und ob die Steuer vor oder nach ihnen berechnet wurde. Fast immer liegt es an einem davon.
 
-— **Abu Umair**
+— **Mozvel**

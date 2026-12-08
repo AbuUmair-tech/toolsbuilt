@@ -5,7 +5,7 @@ shortTitle: "How to calculate GPA and CGPA"
 description: "Work out your semester GPA from grades and credit hours, then your cumulative CGPA and the GPA you need next semester. Step by step with real numbers."
 date: 2026-11-22
 updated: 2026-11-22
-author: "Abu Umair"
+author: "Mozvel"
 category: "Student guide"
 tool: "gpa-calculator"
 relatedTools:
@@ -144,4 +144,4 @@ Open the [GPA calculator](/tools/gpa-calculator/), add each course with its grad
 
 If your course has a final exam still to come, the guide on [how to calculate your grade](/blog/how-to-calculate-your-grade/) shows how to work out the score you need in one course. When your result card and your own calculation disagree, ask your department how they count repeated courses and labs. It is usually one of those two.
 
-— **Abu Umair**
+— **Mozvel**

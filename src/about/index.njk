@@ -4,7 +4,7 @@ permalink: /about/
 updated: 2026-11-23
 ---
 {% block jsonLd %}
-  <!-- JSON-LD: ProfilePage for the site's author -->
+  <!-- JSON-LD: ProfilePage for the studio that makes the site -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -12,12 +12,12 @@ updated: 2026-11-23
     "url": "https://toolsbuilt.com/about/",
     "dateModified": {{ updated | isoDate | jsonStr }},
     "mainEntity": {
-      "@type": "Person",
+      "@type": "Organization",
       "name": {{ site.authorName | jsonStr }},
       "url": {{ site.authorUrl | jsonStr }},
       "sameAs": {{ (site.authorSameAs or []) | jsonStr }},
       "description": {{ 'site.authorBio' | t | jsonStr }},
-      "knowsAbout": ["Web development", "Calculators", "Odoo Studio", "Business process setup"]
+      "knowsAbout": ["Web development", "Calculators", "Browser tools", "Odoo development"]
     }
   }
   </script>

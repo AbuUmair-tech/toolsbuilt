@@ -5,7 +5,7 @@ shortTitle: "Cara menghitung nilai"
 description: "Hitung nilai mata kuliah dengan bobot dari silabus, lalu nilai pasti yang Anda butuhkan di ujian akhir. Langkah demi langkah, dengan angka nyata."
 date: 2026-11-19
 updated: 2026-11-19
-author: "Abu Umair"
+author: "Mozvel"
 category: "Panduan pelajar"
 tool: "grade-calculator"
 relatedTools:
@@ -146,4 +146,4 @@ Angka-angka Anda tetap di browser Anda, dan tidak perlu mendaftar. Jika sekolah 
 
 Satu hal terakhir: nilai di daftar nilai resmi itulah yang berlaku. Jika hasil hitungan Anda berbeda dengan yang tertera di portal, tanyakan kepada dosen atau guru Anda bagaimana mereka membobot setiap komponen. Itu pertanyaan yang wajar, dan jawabannya biasanya menjelaskan selisihnya.
 
-— **Abu Umair**
+— **Mozvel**

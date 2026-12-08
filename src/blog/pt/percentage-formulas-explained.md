@@ -5,7 +5,7 @@ shortTitle: "Fórmulas de porcentagem"
 description: "Fórmulas de porcentagem para notas de prova, descontos e aumentos ou quedas de preço, cada uma passo a passo, e os erros que levam a respostas erradas."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guia de matemática"
 tool: "percentage-calculator"
 relatedTools:

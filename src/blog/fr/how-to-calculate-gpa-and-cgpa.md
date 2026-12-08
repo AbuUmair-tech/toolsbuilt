@@ -5,7 +5,7 @@ shortTitle: "Calculer son GPA et son CGPA"
 description: "Calculez votre GPA du semestre avec vos notes et vos crédits, puis votre CGPA (GPA cumulé) et le GPA à viser ensuite. Pas à pas, avec de vrais chiffres."
 date: 2026-11-22
 updated: 2026-11-22
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guide de l'étudiant"
 tool: "gpa-calculator"
 relatedTools:
@@ -144,4 +144,4 @@ Ouvrez le [calculateur de GPA](/tools/gpa-calculator/), ajoutez chaque cours ave
 
 S'il vous reste un examen final dans un cours, le guide [comment calculer sa moyenne](/blog/how-to-calculate-your-grade/) montre comment trouver la note qu'il vous faut dans ce cours. Si votre relevé et votre propre calcul ne tombent pas d'accord, demandez à votre département comment il compte les cours repassés et les TP. L'explication se trouve presque toujours de ce côté-là.
 
-— **Abu Umair**
+— **Mozvel**

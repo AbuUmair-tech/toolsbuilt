@@ -5,7 +5,7 @@ shortTitle: "معادلات النسبة المئوية"
 description: "معادلات النسبة المئوية لدرجات الامتحانات وخصومات المتاجر وزيادة الأسعار أو نقصانها، محلولة خطوة بخطوة، مع الأخطاء التي تعطي إجابات خاطئة."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "دليل رياضيات"
 tool: "percentage-calculator"
 relatedTools:

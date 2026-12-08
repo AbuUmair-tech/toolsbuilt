@@ -5,7 +5,7 @@ shortTitle: "प्रतिशत फ़ॉर्मूले"
 description: "परीक्षा के अंक, दुकान के डिस्काउंट और कीमतों की बढ़त या घटत के प्रतिशत फ़ॉर्मूले, हर एक स्टेप बाय स्टेप हल किया हुआ, और गलत जवाब देने वाली गलतियाँ भी।"
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "गणित गाइड"
 tool: "percentage-calculator"
 relatedTools:

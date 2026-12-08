@@ -8,6 +8,7 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const SITE_DIR = path.join(ROOT, '_site');
+const SITE_DATA = require(path.join(ROOT, 'src', '_data', 'site.json'));
 const tools = require(path.join(ROOT, 'src/_data/tools.json'));
 // Listed tools only appear in lists; country pages (listed: false) are reached through their parent
 const listedTools = tools.filter(t => t.listed !== false);
@@ -182,8 +183,8 @@ tools.forEach(tool => {
 
   // Byline & Privacy Note (replaces old large trust block)
   assert(
-    toolHtml.includes('class="tool-byline"') && toolHtml.includes('Abu Umair'),
-    `/tools/${tool.slug}/ renders author 'Abu Umair'`
+    toolHtml.includes('class="tool-byline"') && toolHtml.includes(`>${SITE_DATA.authorName}</a>`),
+    `/tools/${tool.slug}/ renders author '${SITE_DATA.authorName}'`
   );
   assert(
     !toolHtml.includes('TODO_'),

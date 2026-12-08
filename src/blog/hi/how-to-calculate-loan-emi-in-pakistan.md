@@ -5,7 +5,7 @@ shortTitle: "पाकिस्तान में लोन EMI"
 description: "EMI फ़ॉर्मूले से अपनी मासिक लोन किस्त रुपयों में स्टेप बाय स्टेप निकालें, और देखें कि अवधि, KIBOR और अतिरिक्त भुगतान से आपकी लागत कैसे बदलती है।"
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "फ़ाइनेंस गाइड"
 tool: "loan-emi-calculator"
 relatedTools:

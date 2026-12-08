@@ -5,7 +5,7 @@ shortTitle: "Cara menghitung IP dan IPK"
 description: "Hitung IP semester dari nilai dan SKS, lalu IPK kumulatif dan IP yang Anda butuhkan di semester berikutnya. Langkah demi langkah, dengan angka nyata."
 date: 2026-11-22
 updated: 2026-11-22
-author: "Abu Umair"
+author: "Mozvel"
 category: "Panduan pelajar"
 tool: "gpa-calculator"
 relatedTools:
@@ -144,4 +144,4 @@ Buka [kalkulator GPA](/tools/gpa-calculator/), tambahkan setiap mata kuliah bese
 
 Jika salah satu mata kuliah Anda masih menunggu ujian akhir, panduan [cara menghitung nilai](/blog/how-to-calculate-your-grade/) menjelaskan cara mencari nilai yang Anda butuhkan di mata kuliah itu. Jika KHS Anda berbeda dari hitungan sendiri, tanyakan ke bagian akademik jurusan bagaimana mata kuliah ulang dan praktikum dihitung. Biasanya penyebabnya salah satu dari keduanya.
 
-— **Abu Umair**
+— **Mozvel**

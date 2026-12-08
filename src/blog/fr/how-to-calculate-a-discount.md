@@ -5,7 +5,7 @@ shortTitle: "Calculer une remise"
 description: "Prix soldé, pourcentage de remise, coupons cumulés et taxe en caisse : pas à pas sur un vrai panier, avec les offres groupées et le prix d'origine."
 date: 2026-11-29
 updated: 2026-11-29
-author: "Abu Umair"
+author: "Mozvel"
 category: "Guide d'achat"
 tool: "discount-calculator"
 relatedTools:
@@ -147,4 +147,4 @@ Ce lien ouvre le [calculateur de remise](/tools/discount-calculator/?price=120&o
 
 Pour la taxe seule, le [calculateur de taxe de vente](/tools/sales-tax-calculator/) ajoute ou retire la taxe de n'importe quel prix. Et quand votre ticket et votre propre calcul ne tombent pas d'accord, regardez deux choses : l'ordre dans lequel les coupons ont été appliqués, et si la taxe a été calculée avant ou après eux. Neuf fois sur dix, c'est l'un ou l'autre.
 
-— **Abu Umair**
+— **Mozvel**

@@ -5,7 +5,7 @@ shortTitle: "How to calculate your grade"
 description: "Work out your weighted class grade from the syllabus, then the exact score you need on the final exam. Step by step with real numbers and common mistakes."
 date: 2026-11-19
 updated: 2026-11-19
-author: "Abu Umair"
+author: "Mozvel"
 category: "Student guide"
 tool: "grade-calculator"
 relatedTools:
@@ -146,4 +146,4 @@ Your numbers stay in your browser, and there is no sign-up. If your school grade
 
 One last thing: the grade in the official gradebook is the one that counts. If your calculation and the portal disagree, ask your teacher how they weight the categories. It is a fair question, and the answer usually explains the gap.
 
-— **Abu Umair**
+— **Mozvel**

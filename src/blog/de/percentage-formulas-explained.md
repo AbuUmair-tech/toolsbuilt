@@ -5,7 +5,7 @@ shortTitle: "Prozentformeln"
 description: "Prozentformeln für Prüfungspunkte, Rabatte und Preisänderungen, Schritt für Schritt gerechnet, dazu die Fehler, die zu falschen Ergebnissen führen."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Mathe-Ratgeber"
 tool: "percentage-calculator"
 relatedTools:

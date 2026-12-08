@@ -9,10 +9,7 @@ toolActions: true
 {% set parentTool = (tools | findTool(currentTool.parent)) if currentTool and currentTool.parent else null %}
 {% set crumbName = (countryCode | regionName) if countryCode else (currentTool.shortName or currentTool.name or title) %}
 
-{% set authorName = site.authorName or "Abu Umair" %}
-{% if site.authorName and site.authorName.includes("TODO_") %}
-  {% set authorName = "Abu Umair" %}
-{% endif %}
+{% set authorName = site.authorName %}
 
 {# One date per page: the byline's "Updated", JSON-LD dateModified and the sitemap's lastmod #}
 {% set pageUpdated = (currentTool.updated if currentTool else '') or '2026-10-15' %}
@@ -97,7 +94,7 @@ toolActions: true
     "isAccessibleForFree": true,
     {% if areaServed %}"areaServed": { "@type": "Country", "name": {{ areaServed | jsonStr }} },
     {% endif %}    "author": {
-      "@type": "Person",
+      "@type": "Organization",
       "name": {{ authorName | jsonStr }},
       "url": {{ site.authorUrl | jsonStr }},
       "sameAs": {{ (site.authorSameAs or []) | jsonStr }}
@@ -223,7 +220,7 @@ toolActions: true
           </div>
           <p class="tool-hero-description">{{ currentTool.description if currentTool else description }}</p>
           <p class="tool-byline">
-            {% set updatedTime %}<time datetime="{{ pageUpdated }}">{{ pageUpdated | humanDate }}</time>{% endset %}{% set authorLink %}<a href="/about/#author" rel="author">{{ authorName }}</a>{% endset %}{{ 'toolPage.byline' | t({ author: authorLink | safe, date: updatedTime | safe }) }}
+            {% set updatedTime %}<time datetime="{{ pageUpdated }}">{{ pageUpdated | humanDate }}</time>{% endset %}{% set authorLink %}<a href="{{ site.authorUrl }}" rel="author">{{ authorName }}</a>{% endset %}{{ 'toolPage.byline' | t({ author: authorLink | safe, date: updatedTime | safe }) }}
           </p>
           <ul class="hero-chips" aria-label="{{ 'toolPage.ariaLabel.tool-ul1' | t }}">
             <li>{{ 'toolPage.content.tool.li2' | t }}</li>

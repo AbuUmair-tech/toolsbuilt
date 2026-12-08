@@ -5,7 +5,7 @@ shortTitle: "EMI Pinjaman di Pakistan"
 description: "Hitung cicilan bulanan pinjaman dengan rumus EMI langkah demi langkah dalam rupee, dan lihat pengaruh tenor, KIBOR, dan pembayaran tambahan."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Panduan keuangan"
 tool: "loan-emi-calculator"
 relatedTools:

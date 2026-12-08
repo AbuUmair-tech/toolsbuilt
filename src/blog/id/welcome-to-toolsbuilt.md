@@ -5,7 +5,7 @@ shortTitle: "Selamat datang di ToolsBuilt"
 description: "ToolsBuilt adalah 50 kalkulator dan alat web gratis dalam 9 bahasa. Tanpa daftar dan tanpa iklan, semua angka Anda dihitung di dalam browser Anda sendiri."
 date: 2026-10-24
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Tentang ToolsBuilt"
 tool: "password-generator"
 relatedTools:
@@ -104,7 +104,7 @@ Poin terakhir itu paling penting untuk urusan uang. Kalkulator pinjaman bisa mem
 
 ## Siapa yang membuat ToolsBuilt?
 
-ToolsBuilt dibuat dan dikelola oleh satu orang, [Abu Umair](/about/#author), yang membangun alat-alatnya serta mengurus panduan dan penjelasan di setiap halaman. Situs ini adalah situs web statis yang dibuat dengan [Eleventy](https://www.11ty.dev/) dan JavaScript biasa, tanpa framework yang berat, dan di-hosting di GitHub Pages. Seluruh kode sumbernya [terbuka untuk umum di GitHub](https://github.com/AbuUmair-tech/toolsbuilt).
+ToolsBuilt dibuat dan dikelola oleh [Mozvel](https://mozvel.odoo.com/), sebuah studio kecil yang membangun alat-alatnya serta mengurus panduan dan penjelasan di setiap halaman. Situs ini adalah situs web statis yang dibuat dengan [Eleventy](https://www.11ty.dev/) dan JavaScript biasa, tanpa framework yang berat, dan di-hosting di GitHub Pages. Seluruh kode sumbernya [terbuka untuk umum di GitHub](https://github.com/AbuUmair-tech/toolsbuilt).
 
 Membuka kode untuk umum adalah bagian dari janji privasi. Anda tidak perlu sekadar percaya pada kata-kata saya bahwa sebuah alat berjalan di browser Anda: siapa pun yang bisa membaca JavaScript dapat membuka kode alat itu dan melihat persis bagaimana alat itu menghitung jawabannya.
 
@@ -120,4 +120,4 @@ Alat baru akan ditambahkan sesuai permintaan, dan alat yang sudah ada akan terus
 
 Terima kasih sudah berkunjung. Semoga ToolsBuilt menghemat sebagian waktu Anda.
 
-— **Abu Umair**
+— **Mozvel**

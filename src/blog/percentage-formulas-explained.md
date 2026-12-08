@@ -5,7 +5,7 @@ shortTitle: "Percentage formulas"
 description: "Percentage formulas for exam marks, shop discounts and price increases or decreases, each worked step by step, plus the mistakes that give wrong answers."
 date: 2026-11-18
 updated: 2026-11-18
-author: "Abu Umair"
+author: "Mozvel"
 category: "Math guide"
 tool: "percentage-calculator"
 relatedTools:

@@ -5,7 +5,7 @@ shortTitle: "How to calculate a discount"
 description: "Work out the sale price, the percent off, stacked coupons and the tax at checkout. Step by step with one real basket, plus BOGO deals and the original price."
 date: 2026-11-29
 updated: 2026-11-29
-author: "Abu Umair"
+author: "Mozvel"
 category: "Shopping guide"
 tool: "discount-calculator"
 relatedTools:
@@ -147,4 +147,4 @@ This link opens the [discount calculator](/tools/discount-calculator/?price=120&
 
 For tax on its own, the [sales tax calculator](/tools/sales-tax-calculator/) adds or removes tax from any price. And when your receipt and your own sum do not match, look at two things: the order the coupons went on, and whether the tax was worked out before or after them. It is nearly always one of those.
 
-— **Abu Umair**
+— **Mozvel**
