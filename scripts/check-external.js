@@ -15,8 +15,8 @@
  *    importScripts(), new Worker/EventSource/WebSocket) in inline scripts and _site/**.js
  * 4. manifest.webmanifest icon sources
  *
- * Allowlist: https://www.googletagmanager.com, only inside the inline
- * consent-gated analytics loader (an inline <script> that defines gtag).
+ * Allowlist: https://www.googletagmanager.com and https://pagead2.googlesyndication.com
+ * (AdSense), only inside the inline consent-gated analytics loader (an inline <script> that defines gtag).
  * Plain <a href> links to other sites are allowed.
  */
 
@@ -27,7 +27,7 @@ const ROOT = path.resolve(__dirname, '..');
 const SITE_DIR = path.join(ROOT, '_site');
 
 const SITE_HOSTS = new Set(['toolsbuilt.com']);
-const ANALYTICS_ORIGIN = 'https://www.googletagmanager.com';
+const ANALYTICS_ORIGINS = new Set(['https://www.googletagmanager.com', 'https://pagead2.googlesyndication.com']);
 
 // <link rel> values that make the browser fetch or connect to the href
 const RESOURCE_LINK_RELS = new Set([
@@ -122,7 +122,7 @@ function checkJs(js, where, errors, { allowAnalytics = false } = {}) {
     while ((m = pattern.exec(js)) !== null) {
       const origin = externalOrigin(m[2]);
       if (!origin) continue;
-      if (allowAnalytics && origin === ANALYTICS_ORIGIN) continue;
+      if (allowAnalytics && ANALYTICS_ORIGINS.has(origin)) continue;
       errors.push(`${where}: script loads external ${m[2]}`);
     }
   }
