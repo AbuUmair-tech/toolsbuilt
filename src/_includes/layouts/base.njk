@@ -92,6 +92,12 @@
   {% if lang != 'en' %}<script>window.I18N = {{ [toolSlug, toolScript | toolDir, toolLogic | toolDir, 'salary-tax-calculator' if taxEngine] | clientStrings }};</script>
   {% endif %}{% block jsonLd %}{% endblock %}
 
+  {%- if site.adsenseClient and not noindex %}
+  <!-- Google AdSense (not on noindex pages such as 404) -->
+  <meta name="google-adsense-account" content="{{ site.adsenseClient }}">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsenseClient }}" crossorigin="anonymous"></script>
+  {%- endif %}
+
   <!-- Google Analytics & Cookie Consent initialization -->
   <script>
     (function () {
