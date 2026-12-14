@@ -92,6 +92,11 @@
   {% if lang != 'en' %}<script>window.I18N = {{ [toolSlug, toolScript | toolDir, toolLogic | toolDir, 'salary-tax-calculator' if taxEngine] | clientStrings }};</script>
   {% endif %}{% block jsonLd %}{% endblock %}
 
+  {%- if site.adsenseClient and not noindex %}
+  <!-- Google AdSense account tag (no request). The ad script itself loads only after cookie consent, below. -->
+  <meta name="google-adsense-account" content="{{ site.adsenseClient }}">
+  {%- endif %}
+
   <!-- Google Analytics & Cookie Consent initialization -->
   <script>
     (function () {
@@ -113,6 +118,14 @@
         s.async = true;
         s.src = 'https://www.googletagmanager.com/gtag/js?id=G-QR15X9WS1J';
         document.head.appendChild(s);
+{%- if site.adsenseClient and not noindex %}
+        // Google AdSense: same consent gate as analytics
+        var ad = document.createElement('script');
+        ad.async = true;
+        ad.crossOrigin = 'anonymous';
+        ad.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsenseClient }}';
+        document.head.appendChild(ad);
+{%- endif %}
       };
 
       // Try early init if user has previously granted consent
